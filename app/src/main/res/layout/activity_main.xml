@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1. الحاوية الرئيسية للصفحة (عناصر فوق بعض في النص) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="#FAF7F2">
+
+    <!-- 2. عنوان اللعبة -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="X O Game"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:layout_marginBottom="10dp" />
+
+    <!-- 3. نص الحالة (بيعرض دور مين أو مين كسب) -->
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Player X Turn"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#C0392B"
+        android:layout_marginBottom="24dp" />
+
+    <!-- 4. شبكة اللعب 3 × 3 -->
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="3"
+        android:layout_marginBottom="28dp">
+
+        <!-- الصف الأول -->
+        <Button
+            android:id="@+id/btn0"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:textSize="34sp"
+            android:layout_margin="4dp" />
+
+        <Button
+            android:id="@+id/btn1"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:textSize="34sp"
+            android:layout_margin="4dp" />
+
+        <Button
+            android:id="@+id/btn2"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:textSize="34sp"
+            android:layout_margin="4dp" />
+
+        <!-- الصف الثاني -->
+        <Button
+            android:id="@+id/btn3"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:textSize="34sp"
+            android:layout_margin="4dp" />
+
+        <Button
+            android:id="@+id/btn4"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:textSize="34sp"
+            android:layout_margin="4dp" />
+
+        <Button
+            android:id="@+id/btn5"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:textSize="34sp"
+            android:layout_margin="4dp" />
+
+        <!-- الصف الثالث -->
+        <Button
+            android:id="@+id/btn6"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:textSize="34sp"
+            android:layout_margin="4dp" />
+
+        <Button
+            android:id="@+id/btn7"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:textSize="34sp"
+            android:layout_margin="4dp" />
+
+        <Button
+            android:id="@+id/btn8"
+            android:layout_width="90dp"
+            android:layout_height="90dp"
+            android:textSize="34sp"
+            android:layout_margin="4dp" />
+
+    </GridLayout>
+
+    <!-- 5. زر إعادة اللعبة من الأول -->
+    <Button
+        android:id="@+id/resetBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Restart Game"
+        android:textSize="18sp"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp" />
+
+</LinearLayout>
